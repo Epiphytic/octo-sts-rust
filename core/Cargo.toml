@@ -34,5 +34,5 @@ async-trait = "0.1.92"
 
 [dev-dependencies]
 tokio = { version = "1.53.1", features = ["rt", "macros"] }
-rsa = "0.9.10"
+rsa = "0.10.0"
 rand = "0.8.8"
